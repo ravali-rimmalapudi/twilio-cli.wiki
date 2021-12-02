@@ -3,8 +3,6 @@
 Customer receives error when installing a plugin using Windows 10, telling them that the yarn check exited with a code 1.
 
     Error: yarn add @twilio-labs/plugin-XXXXXX@latest --non-interactive --mutex=file:C:\Users\<YOUR USER NAME>\.twilio-cli\yarn.lock --preferred-cache-folder=C:\Users\<YOUR_USER_NAME>\.twilio-cli\yarn --check-files exited with code 1
-***
-
 
 
 ### Workarounds:
