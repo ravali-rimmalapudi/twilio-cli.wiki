@@ -2,7 +2,7 @@ The profiles and login functionality are meant to be used in Desktop environment
 
 If you set an environment variable for Twilio CLI it needs to be store in your system environment, not in an .env file.
 
-See the following for more information about how to set these depending on your operating system: Working with Environment Variables
+See the following for more information about how to set these depending on your operating system: [Working with Environment Variables](#working-with-environment-variables)
 
 Once you have set the environment variable you can skip the "twilio login" step as you don't need to login. Any CLI API commands will automatically pull your credentials from the environment variable.
 
@@ -41,9 +41,8 @@ Since this would only set this for our current session we need to add this comma
     export NAME="JoJo"
 
 **References:**
-***
 
+https://www.twilio.com/blog/2017/01/how-to-set-environment-variables.html 
 
-https://www.twilio.com/blog/2017/01/how-to-set-environment-variables.html
 https://www.twilio.com/blog/working-with-environment-variables-in-php
 
